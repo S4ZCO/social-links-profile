@@ -1,6 +1,6 @@
 :root {
   --wd-card: 450px;
-  --flex-gap: 0.8em;
+  --flex-gap: clamp(0.75rem, 0.5rem + 1vw, 1.25rem);
   --clr-location: hsl(75, 94%, 57%);
   --clr-btn-active: hsl(75, 94%, 57%);
   --clr-font: hsl(0, 0%, 100%);
@@ -48,7 +48,7 @@ body {
   display: flex;
   align-items: center;
   flex-direction: column;
-  gap: 1rem;
+  gap: var(--flex-gap);
 }
 
 .card {
@@ -68,6 +68,7 @@ body {
 }
 
 .card h1 {
+  color: var(--clr-font);
   font-size: var(--font-size-lg);
   font-weight: var(--font-weight-semibold);
 }
@@ -78,6 +79,7 @@ body {
 }
 
 .card__bio {
+  color: var(--clr-font);
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-regular);
 }
@@ -95,6 +97,7 @@ ul {
   display: block;
   width: 100%;
   padding: var(--btn-padding);
+  font-weight: var(--font-weight-semibold);
   border-radius: var(--btn-bd-radius);
   background-color: var(--clr-button);
   text-decoration: none;
